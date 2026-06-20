@@ -1,12 +1,14 @@
 {
+  "id": "/writeyourdiary/diary4.html",
   "name": "WriteYourDiary",
   "short_name": "Diary",
   "description": "Your personal, beautiful, and secure diary companion",
-  "start_url": "/diary4.html",
+  "start_url": "/writeyourdiary/diary4.html",
   "display": "standalone",
   "background_color": "#FFF5F7",
   "theme_color": "#FFB6C1",
   "orientation": "portrait",
+  "categories": ["lifestyle", "productivity"],
   "icons": [
     {
       "src": "icon-192.png",
@@ -16,8 +18,7 @@
     {
       "src": "icon-512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
+      "type": "image/png"
     }
   ]
 }
